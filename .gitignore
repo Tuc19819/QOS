@@ -1,0 +1,14 @@
+.DS_Store
+.claude/
+build/
+*.o
+*.obj
+*.elf
+*.efi
+research/archy/
+research/darwin/
+research/freebsd/
+research/haiku/
+research/newton/
+research/templeos/
+research/window-managers/
